@@ -5,12 +5,11 @@ import { ProjectCard } from "./ProjectCard";
 
 const projectsData = [
   {
-    title: "Dashboard de Vendas",
-    description: "Um dashboard interativo desenvolvido em Power BI para monitoramento de vendas, ticket médio e performance de vendedores em tempo real.",
-    tags: ["Power BI", "SQL", "DAX", "Data Modeling"],
-    imageUrl: "", // Left empty to use the fallback until actual images are added
-    demoUrl: "#",
-    githubUrl: "https://github.com/RuanRubino/melanoma_classification_ai",
+    title: "Dashboard Análise de Dados",
+    description: "Um dashboard interativo desenvolvido em Power BI para análise de empresas Uniocórnio em todo o mundo.",
+    tags: ["Power BI", "DAX", "Data Modeling"],
+    imageUrl: "/unicorn.png", // Left empty to use the fallback until actual images are added
+    demoUrl: "https://app.powerbi.com/view?r=eyJrIjoiYmMzZDk5Y2MtMjlkOC00YThiLWJlNWMtNjJkOGU5YjQ1N2E0IiwidCI6IjMwYjFlNWVhLWUwNWUtNGE3Ny05OWQzLWEzYzYyYzMyODc4NCJ9"
   },
   {
     title: "Classificação de Melanoma",

@@ -11,9 +11,10 @@ interface ProjectCardProps {
   imageUrl: string;
   demoUrl?: string;
   githubUrl?: string;
+  viewProjectLabel?: string;
 }
 
-export function ProjectCard({ title, description, tags, imageUrl, demoUrl, githubUrl }: ProjectCardProps) {
+export function ProjectCard({ title, description, tags, imageUrl, demoUrl, githubUrl, viewProjectLabel = "Ver Projeto" }: ProjectCardProps) {
   return (
     <motion.div
       whileHover={{ y: -10 }}
@@ -62,7 +63,7 @@ export function ProjectCard({ title, description, tags, imageUrl, demoUrl, githu
               rel="noopener noreferrer"
               className="flex-1 flex items-center justify-center gap-2 py-2.5 bg-primary-600 hover:bg-primary-500 text-white rounded-lg text-sm font-medium transition-colors"
             >
-              <ExternalLink size={16} /> Ver Projeto
+              <ExternalLink size={16} /> {viewProjectLabel}
             </a>
           )}
           {githubUrl && (

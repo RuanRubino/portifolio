@@ -4,14 +4,7 @@ import { useState, useEffect } from "react";
 import { Menu, X, Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
 import { motion, AnimatePresence } from "framer-motion";
-
-const navLinks = [
-  { name: "Início", href: "#home" },
-  { name: "Sobre", href: "#about" },
-  { name: "Projetos", href: "#projects" },
-  { name: "Habilidades", href: "#skills" },
-  { name: "Contato", href: "#contact" },
-];
+import { useLanguage } from "@/context/LanguageContext";
 
 export function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -19,6 +12,15 @@ export function Navbar() {
   const [activeSection, setActiveSection] = useState("home");
   const { theme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
+  const { language, toggleLanguage, texts } = useLanguage();
+
+  const navLinks = [
+    { name: texts.navbar.links.home, href: "#home" },
+    { name: texts.navbar.links.about, href: "#about" },
+    { name: texts.navbar.links.projects, href: "#projects" },
+    { name: texts.navbar.links.skills, href: "#skills" },
+    { name: texts.navbar.links.contact, href: "#contact" },
+  ];
 
   useEffect(() => {
     // eslint-disable-next-line
@@ -27,7 +29,7 @@ export function Navbar() {
       setIsScrolled(window.scrollY > 20);
 
       // Determine active section
-      const sections = navLinks.map(link => link.href.substring(1));
+      const sections = ["home", "about", "projects", "skills", "contact"];
       let current = "";
       for (const section of sections) {
         const element = document.getElementById(section);
@@ -91,6 +93,14 @@ export function Navbar() {
             ))}
           </div>
 
+          <button
+            onClick={toggleLanguage}
+            className="px-3 py-1.5 rounded-full text-sm font-semibold hover:bg-(--border) transition-colors border border-(--border)"
+            aria-label="Toggle Language"
+          >
+            {language === "pt" ? "EN" : "PT"}
+          </button>
+
           {mounted && (
             <button
               onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
@@ -104,6 +114,14 @@ export function Navbar() {
 
         {/* Mobile Toggle */}
         <div className="md:hidden flex items-center space-x-4">
+          <button
+            onClick={toggleLanguage}
+            className="px-2.5 py-1 rounded-full text-xs font-semibold hover:bg-(--border) transition-colors border border-(--border)"
+            aria-label="Toggle Language"
+          >
+            {language === "pt" ? "EN" : "PT"}
+          </button>
+
           {mounted && (
             <button
               onClick={() => setTheme(theme === "dark" ? "light" : "dark")}

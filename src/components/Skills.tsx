@@ -1,26 +1,21 @@
 "use client";
 
 import { motion } from "framer-motion";
-
-const skills = [
-  { name: "Power BI", level: 95 },
-  { name: "React / Next.js", level: 95 },
-  { name: "SQL", level: 90 },
-  { name: "JavaScript", level: 90 },
-  { name: "Python", level: 80 },
-  { name: "C++", level: 70 },
-];
+import { useLanguage } from "@/context/LanguageContext";
 
 export function Skills() {
+  const { texts } = useLanguage();
+  const skills = texts.skills.items;
+
   return (
     <section id="skills" className="py-20 md:py-32">
       <div className="container mx-auto px-6 md:px-12">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-4">
-            Minhas <span className="text-primary-500">Habilidades</span>
+            {texts.skills.title} <span className="text-primary-500">{texts.skills.titleHighlight}</span>
           </h2>
           <p className="text-lg opacity-70 max-w-2xl mx-auto">
-            Ferramentas e tecnologias que utilizo para criar soluções.
+            {texts.skills.subtitle}
           </p>
         </div>
 
@@ -52,7 +47,7 @@ export function Skills() {
             transition={{ duration: 0.5, delay: 0.5 }}
             className="mt-16 glass p-8 rounded-2xl flex flex-wrap justify-center gap-4 border border-(--border)"
           >
-            {["DAX", "Power Query", "Pandas", "NumPy", "PostgreSQL", "Git", "Figma", "Tailwind CSS"].map((tech) => (
+            {texts.skills.tools.map((tech) => (
               <span key={tech} className="px-4 py-2 bg-(--background) border border-(--border) rounded-xl text-sm font-medium hover:border-primary-500 transition-colors cursor-default">
                 {tech}
               </span>

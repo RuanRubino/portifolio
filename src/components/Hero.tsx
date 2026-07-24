@@ -1,10 +1,13 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Download } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Image from 'next/image'
+import { useLanguage } from "@/context/LanguageContext";
 
 export function Hero() {
+  const { texts } = useLanguage();
+
   return (
     <section id="home" className="pt-32 pb-20 md:pt-48 md:pb-32 flex items-center justify-center min-h-screen">
       <div className="container mx-auto px-6 md:px-12 flex flex-col-reverse md:flex-row items-center justify-between gap-12">
@@ -17,7 +20,7 @@ export function Hero() {
             transition={{ duration: 0.5 }}
             className="text-primary-500 font-semibold tracking-wide uppercase mb-2"
           >
-            Olá, eu sou
+            {texts.hero.greeting}
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
@@ -25,7 +28,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.1 }}
             className="text-5xl md:text-7xl font-bold mb-4 tracking-tight"
           >
-            Ruan Rubino de Carvalho
+            {texts.hero.name}
           </motion.h1>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -33,7 +36,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-2xl md:text-4xl font-medium opacity-80 mb-6"
           >
-            Data Analyst / Full stack Developer
+            {texts.hero.role}
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -41,7 +44,7 @@ export function Hero() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-lg md:text-xl opacity-70 mb-10 max-w-2xl mx-auto md:mx-0 leading-relaxed"
           >
-            Transformo dados complexos em insights relevantes. Especialista em dashboards interativos, modelagem de dados e soluções de Business Intelligence que impulsionam resultados.
+            {texts.hero.description}
           </motion.p>
 
           <motion.div
@@ -54,13 +57,13 @@ export function Hero() {
               href="#projects"
               className="px-8 py-4 bg-primary-600 hover:bg-primary-500 text-white rounded-full font-medium transition-all shadow-lg shadow-(--color-primary-500)/30 hover:shadow-(--color-primary-500)/50 flex items-center gap-2 w-full sm:w-auto justify-center"
             >
-              Ver Projetos <ArrowRight size={20} />
+              {texts.hero.ctaProjects} <ArrowRight size={20} />
             </a>
             <a
               href="#contact"
               className="px-8 py-4 bg-(--card) text-(--foreground) border border-(--border) hover:border-primary-500 rounded-full font-medium transition-all flex items-center gap-2 w-full sm:w-auto justify-center"
             >
-              Contato
+              {texts.hero.ctaContact}
             </a>
           </motion.div>
         </div>

@@ -1,4 +1,9 @@
+"use client";
+
+import { useLanguage } from "@/context/LanguageContext";
+
 export function Footer() {
+  const { texts } = useLanguage();
   const currentYear = new Date().getFullYear();
 
   return (
@@ -9,7 +14,7 @@ export function Footer() {
         </div>
 
         <p className="text-sm opacity-70 text-center md:text-left">
-          &copy; {currentYear} Ruan Rubino de Carvalho. Todos os direitos reservados.
+          &copy; {currentYear} Ruan Rubino de Carvalho. {texts.footer.rights}
         </p>
 
         <div className="flex gap-4">

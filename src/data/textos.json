@@ -1,0 +1,210 @@
+{
+  "pt": {
+    "navbar": {
+      "links": {
+        "home": "Início",
+        "about": "Sobre",
+        "projects": "Projetos",
+        "skills": "Habilidades",
+        "contact": "Contato"
+      }
+    },
+    "hero": {
+      "greeting": "Olá, eu sou",
+      "name": "Ruan Rubino de Carvalho",
+      "role": "Data Analyst / Full stack Developer",
+      "description": "Transformo dados complexos em insights relevantes. Especialista em dashboards interativos, modelagem de dados e soluções de Business Intelligence que impulsionam resultados.",
+      "ctaProjects": "Ver Projetos",
+      "ctaContact": "Contato"
+    },
+    "about": {
+      "title": "Sobre",
+      "titleHighlight": "Mim",
+      "paragraph1": "Sou um Desenvolvedor e apaixonado por dados e em descobrir histórias ocultas nos números. Minha jornada na tecnologia começou com a curiosidade de entender como as empresas podem tomar decisões mais assertivas baseadas em fatos e dados.",
+      "paragraph2": "Com forte base analítica, utilizo ferramentas modernas para extrair, processar e visualizar informações estratégicas, criando painéis que realmente entregam valor ao negócio e facilitam a visão de gestores e diretores.",
+      "highlightsTitle": "Destaques Profissionais",
+      "highlights": [
+        "Mestrando em Computação com foco em Computação aplicada",
+        "Criação de Dashboards executivos em Power BI.",
+        "Automação de rotinas utilizando Python.",
+        "Data Analyst"
+      ]
+    },
+    "skills": {
+      "title": "Minhas",
+      "titleHighlight": "Habilidades",
+      "subtitle": "Ferramentas e tecnologias que utilizo para criar soluções.",
+      "items": [
+        { "name": "Power BI", "level": 95 },
+        { "name": "React / Next.js", "level": 95 },
+        { "name": "SQL", "level": 90 },
+        { "name": "JavaScript", "level": 90 },
+        { "name": "Python", "level": 80 },
+        { "name": "C++", "level": 70 }
+      ],
+      "tools": ["DAX", "Power Query", "Pandas", "NumPy", "PostgreSQL", "Git", "Figma", "Tailwind CSS"]
+    },
+    "projects": {
+      "title": "Meus",
+      "titleHighlight": "Projetos",
+      "subtitle": "Uma seleção dos meus melhores trabalhos envolvendo análise de dados, dashboards e desenvolvimento de ferramentas.",
+      "viewProject": "Ver Projeto",
+      "items": [
+        {
+          "title": "Dashboard Análise de Dados",
+          "description": "Um dashboard interativo desenvolvido em Power BI para análise de empresas Uniocórnio em todo o mundo.",
+          "tags": ["Power BI", "DAX", "Data Modeling"],
+          "imageUrl": "/unicorn.png",
+          "demoUrl": "https://app.powerbi.com/view?r=eyJrIjoiYmMzZDk5Y2MtMjlkOC00YThiLWJlNWMtNjJkOGU5YjQ1N2E0IiwidCI6IjMwYjFlNWVhLWUwNWUtNGE3Ny05OWQzLWEzYzYyYzMyODc4NCJ9"
+        },
+        {
+          "title": "Classificação de Melanoma",
+          "description": "Modelo preditivo criado em Python para prever a Classificação de tipos de cancêr de pele.",
+          "tags": ["Python", "Scikit-learn", "Pandas", "TensorFlow", "NumPy"],
+          "imageUrl": "/melanoma.jpg",
+          "githubUrl": "https://github.com/RuanRubino/melanoma_classification_ai"
+        },
+        {
+          "title": "Site promocional",
+          "description": "Site profissional focado em exposição de novas campanhas",
+          "tags": ["React", "JavaScript", "Figma"],
+          "imageUrl": "https://promocaofoztintas.com.br/carrossel/carrossel1.png",
+          "demoUrl": "https://promocaofoztintas.com.br/petcolors"
+        },
+        {
+          "title": "Classificação de vagas de estacionamento",
+          "description": "Desenvolvimento de um modelo capaz de identificar vagas ociosas e ocupadas, auxiliando no projeto de cidades inteligentes. (Otimização bayesiana)",
+          "tags": ["Python", "NumPy", "Pandas"],
+          "imageUrl": "/PK.png",
+          "githubUrl": "https://github.com/RuanRubino/yolo-CNR"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Vamos",
+      "titleHighlight": "Conversar!",
+      "subtitle": "Tem um projeto em mente ou precisa de uma consultoria em dados? Entre em contato.",
+      "infoTitle": "Informações de Contato",
+      "emailLabel": "Email",
+      "linkedinLabel": "LinkedIn",
+      "githubLabel": "GitHub",
+      "nameLabel": "Nome",
+      "namePlaceholder": "Seu nome",
+      "emailPlaceholder": "seu.email@exemplo.com",
+      "messageLabel": "Mensagem",
+      "messagePlaceholder": "Como posso te ajudar?",
+      "sendButton": "Enviar Mensagem",
+      "sendingButton": "Enviando...",
+      "successMessage": "Mensagem enviada com sucesso! Entrarei em contato em breve.",
+      "errorMessage": "Ocorreu um erro ao enviar a mensagem. Verifique a configuração do MailerSend!",
+      "errorRetryMessage": "Ocorreu um erro ao enviar a mensagem. Tente novamente mais tarde."
+    },
+    "footer": {
+      "rights": "Todos os direitos reservados."
+    }
+  },
+  "en": {
+    "navbar": {
+      "links": {
+        "home": "Home",
+        "about": "About",
+        "projects": "Projects",
+        "skills": "Skills",
+        "contact": "Contact"
+      }
+    },
+    "hero": {
+      "greeting": "Hi, I'm",
+      "name": "Ruan Rubino de Carvalho",
+      "role": "Data Analyst / Full Stack Developer",
+      "description": "I turn complex data into relevant insights. Specialist in interactive dashboards, data modeling and Business Intelligence solutions that drive results.",
+      "ctaProjects": "View Projects",
+      "ctaContact": "Contact"
+    },
+    "about": {
+      "title": "About",
+      "titleHighlight": "Me",
+      "paragraph1": "I'm a developer passionate about data and uncovering hidden stories in numbers. My journey in technology began with the curiosity to understand how companies can make more assertive decisions based on facts and data.",
+      "paragraph2": "With a strong analytical background, I use modern tools to extract, process and visualize strategic information, creating dashboards that truly deliver value to the business and make it easier for managers and directors to see the big picture.",
+      "highlightsTitle": "Professional Highlights",
+      "highlights": [
+        "Master's student in Computer Science, focused on Applied Computing",
+        "Creation of executive dashboards in Power BI.",
+        "Automation of routines using Python.",
+        "Data Analyst"
+      ]
+    },
+    "skills": {
+      "title": "My",
+      "titleHighlight": "Skills",
+      "subtitle": "Tools and technologies I use to build solutions.",
+      "items": [
+        { "name": "Power BI", "level": 95 },
+        { "name": "React / Next.js", "level": 95 },
+        { "name": "SQL", "level": 90 },
+        { "name": "JavaScript", "level": 90 },
+        { "name": "Python", "level": 80 },
+        { "name": "C++", "level": 70 }
+      ],
+      "tools": ["DAX", "Power Query", "Pandas", "NumPy", "PostgreSQL", "Git", "Figma", "Tailwind CSS"]
+    },
+    "projects": {
+      "title": "My",
+      "titleHighlight": "Projects",
+      "subtitle": "A selection of my best work involving data analysis, dashboards and tool development.",
+      "viewProject": "View Project",
+      "items": [
+        {
+          "title": "Data Analysis Dashboard",
+          "description": "An interactive dashboard built in Power BI to analyze Unicorn companies around the world.",
+          "tags": ["Power BI", "DAX", "Data Modeling"],
+          "imageUrl": "/unicorn.png",
+          "demoUrl": "https://app.powerbi.com/view?r=eyJrIjoiYmMzZDk5Y2MtMjlkOC00YThiLWJlNWMtNjJkOGU5YjQ1N2E0IiwidCI6IjMwYjFlNWVhLWUwNWUtNGE3Ny05OWQzLWEzYzYyYzMyODc4NCJ9"
+        },
+        {
+          "title": "Melanoma Classification",
+          "description": "Predictive model built in Python to classify types of skin cancer.",
+          "tags": ["Python", "Scikit-learn", "Pandas", "TensorFlow", "NumPy"],
+          "imageUrl": "/melanoma.jpg",
+          "githubUrl": "https://github.com/RuanRubino/melanoma_classification_ai"
+        },
+        {
+          "title": "Promotional Website",
+          "description": "Professional website focused on showcasing new campaigns",
+          "tags": ["React", "JavaScript", "Figma"],
+          "imageUrl": "https://promocaofoztintas.com.br/carrossel/carrossel1.png",
+          "demoUrl": "https://promocaofoztintas.com.br/petcolors"
+        },
+        {
+          "title": "Parking Spot Classification",
+          "description": "Development of a model capable of identifying empty and occupied parking spots, supporting smart city projects. (Bayesian optimization)",
+          "tags": ["Python", "NumPy", "Pandas"],
+          "imageUrl": "/PK.png",
+          "githubUrl": "https://github.com/RuanRubino/yolo-CNR"
+        }
+      ]
+    },
+    "contact": {
+      "title": "Let's",
+      "titleHighlight": "Talk!",
+      "subtitle": "Have a project in mind or need data consulting? Get in touch.",
+      "infoTitle": "Contact Information",
+      "emailLabel": "Email",
+      "linkedinLabel": "LinkedIn",
+      "githubLabel": "GitHub",
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailPlaceholder": "your.email@example.com",
+      "messageLabel": "Message",
+      "messagePlaceholder": "How can I help you?",
+      "sendButton": "Send Message",
+      "sendingButton": "Sending...",
+      "successMessage": "Message sent successfully! I'll get back to you soon.",
+      "errorMessage": "An error occurred while sending the message. Please check the MailerSend configuration!",
+      "errorRetryMessage": "An error occurred while sending the message. Please try again later."
+    },
+    "footer": {
+      "rights": "All rights reserved."
+    }
+  }
+}

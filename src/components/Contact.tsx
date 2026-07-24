@@ -5,8 +5,10 @@ import { Mail, Send } from "lucide-react";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
 import { useState } from "react";
 import React from "react";
+import { useLanguage } from "@/context/LanguageContext";
 
 export function Contact() {
+  const { texts } = useLanguage();
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [message, setMessage] = useState("");
@@ -34,11 +36,11 @@ export function Contact() {
 
         setTimeout(() => setIsSent(false), 5000);
       } else {
-        alert("Ocorreu um erro ao enviar a mensagem. Verifique a configuração do MailerSend!");
+        alert(texts.contact.errorMessage);
       }
     } catch (error) {
       console.error("Erro no envio:", error);
-      alert("Ocorreu um erro ao enviar a mensagem. Tente novamente mais tarde.");
+      alert(texts.contact.errorRetryMessage);
     } finally {
       setIsLoading(false);
     }
@@ -56,24 +58,24 @@ export function Contact() {
         >
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-5xl font-bold mb-4">
-              Vamos <span className="text-primary-500">Conversar!</span>
+              {texts.contact.title} <span className="text-primary-500">{texts.contact.titleHighlight}</span>
             </h2>
             <p className="text-lg opacity-70 max-w-2xl mx-auto">
-              Tem um projeto em mente ou precisa de uma consultoria em dados? Entre em contato.
+              {texts.contact.subtitle}
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12">
             {/* Contact Info */}
             <div className="space-y-8">
-              <h3 className="text-2xl font-semibold mb-6">Informações de Contato</h3>
+              <h3 className="text-2xl font-semibold mb-6">{texts.contact.infoTitle}</h3>
 
               <a href="mailto:ruanrubino@gmail.com" className="flex items-center gap-4 group">
                 <div className="w-12 h-12 flex items-center justify-center rounded-full bg-(--border) group-hover:bg-primary-500 group-hover:text-white transition-colors">
                   <Mail size={20} />
                 </div>
                 <div>
-                  <p className="text-sm opacity-70">Email</p>
+                  <p className="text-sm opacity-70">{texts.contact.emailLabel}</p>
                   <p className="font-medium">ruanrubino@gmail.com</p>
                 </div>
               </a>
@@ -83,7 +85,7 @@ export function Contact() {
                   <FaLinkedinIn size={20} />
                 </div>
                 <div>
-                  <p className="text-sm opacity-70">LinkedIn</p>
+                  <p className="text-sm opacity-70">{texts.contact.linkedinLabel}</p>
                   <p className="font-medium">/in/ruan-rubino</p>
                 </div>
               </a>
@@ -93,7 +95,7 @@ export function Contact() {
                   <FaGithub size={20} />
                 </div>
                 <div>
-                  <p className="text-sm opacity-70">GitHub</p>
+                  <p className="text-sm opacity-70">{texts.contact.githubLabel}</p>
                   <p className="font-medium">/RuanRubino</p>
                 </div>
               </a>
@@ -110,12 +112,12 @@ export function Contact() {
                   <div className="w-8 h-8 rounded-full bg-green-500/20 flex items-center justify-center shrink-0">
                     <Send size={16} />
                   </div>
-                  <p className="text-sm font-medium">Mensagem enviada com sucesso! Entrarei em contato em breve.</p>
+                  <p className="text-sm font-medium">{texts.contact.successMessage}</p>
                 </motion.div>
               )}
               <form className="space-y-6" onSubmit={handleSubmit}>
                 <div>
-                  <label htmlFor="name" className="block text-sm font-medium mb-2">Nome</label>
+                  <label htmlFor="name" className="block text-sm font-medium mb-2">{texts.contact.nameLabel}</label>
                   <input
                     type="text"
                     id="name"
@@ -123,11 +125,11 @@ export function Contact() {
                     onChange={(e) => setName(e.target.value)}
                     required
                     className="w-full px-4 py-3 rounded-xl bg-(--background) border border-(--border) focus:outline-none focus:ring-2 focus:ring-primary-500 transition-all"
-                    placeholder="Seu nome"
+                    placeholder={texts.contact.namePlaceholder}
                   />
                 </div>
                 <div>
-                  <label htmlFor="email" className="block text-sm font-medium mb-2">Email</label>
+                  <label htmlFor="email" className="block text-sm font-medium mb-2">{texts.contact.emailLabel}</label>
                   <input
                     type="email"
                     id="email"
@@ -135,11 +137,11 @@ export function Contact() {
                     onChange={(e) => setEmail(e.target.value)}
                     required
                     className="w-full px-4 py-3 rounded-xl bg-(--background) border border-(--border) focus:outline-none focus:ring-2 focus:ring-primary-500 transition-all"
-                    placeholder="seu.email@exemplo.com"
+                    placeholder={texts.contact.emailPlaceholder}
                   />
                 </div>
                 <div>
-                  <label htmlFor="message" className="block text-sm font-medium mb-2">Mensagem</label>
+                  <label htmlFor="message" className="block text-sm font-medium mb-2">{texts.contact.messageLabel}</label>
                   <textarea
                     id="message"
                     rows={4}
@@ -147,7 +149,7 @@ export function Contact() {
                     onChange={(e) => setMessage(e.target.value)}
                     required
                     className="w-full px-4 py-3 rounded-xl bg-(--background) border border-(--border) focus:outline-none focus:ring-2 focus:ring-primary-500 transition-all resize-none"
-                    placeholder="Como posso te ajudar?"
+                    placeholder={texts.contact.messagePlaceholder}
                   ></textarea>
                 </div>
                 <button
@@ -155,8 +157,8 @@ export function Contact() {
                   disabled={isLoading}
                   className="w-full py-4 bg-primary-600 hover:bg-primary-500 text-white rounded-xl font-medium transition-all shadow-lg hover:shadow-(--color-primary-500)/50 flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed"
                 >
-                  <Send size={18} className={isLoading ? "animate-pulse" : ""} /> 
-                  {isLoading ? "Enviando..." : "Enviar Mensagem"}
+                  <Send size={18} className={isLoading ? "animate-pulse" : ""} />
+                  {isLoading ? texts.contact.sendingButton : texts.contact.sendButton}
                 </button>
               </form>
             </div>
